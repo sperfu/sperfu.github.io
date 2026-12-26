@@ -28,6 +28,7 @@ I welcome enquiries from motivated undergraduate and graduate students who are i
 
 # News
 
+- *2026-12* 🆕 — Three AI4Bread platforms are now live: [3D Breeding](https://greenhouse.ai4bread.com/), [ParaSeeds](https://paraseeds.ai4bread.com/) for parallel breeding, and [iPheno](https://ipheno.ai4bread.com/), our vision-language model platform for crop phenotyping.
 - *2026-09* 🆕 — Our iPheno paper, introducing an open-source dual-aware vision-language model for multi-task fine-scale crop phenotyping, was published in *Plant Communications*. Congrats to the team! 🥂
 - *2026-08* 🆕 — UFold-X: An Enhanced Dual & Dynamic U-Mamba Model for Long-Range RNA Secondary Structure Prediction was accepted for publication in *Nucleic Acids Research* and is now in press. Congrats to the team! 🥂
 - *2026-05* 🆕 — A paper on biased multi-view contrastive learning with attentive masking for spatial transcriptomic analysis was published in *Briefings in Bioinformatics*.
