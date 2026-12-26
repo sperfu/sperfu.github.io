@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" role="img" aria-labelledby="title desc">
+  <title id="title">ParaSeeds parallel breeding</title>
+  <desc id="desc">Parallel crop breeding tracks connect seeds, field plots, data points, and selection outcomes.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff1d9"/><stop offset="1" stop-color="#eef8e9"/></linearGradient>
+    <linearGradient id="field" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#d4e8ad"/><stop offset="1" stop-color="#83b879"/></linearGradient>
+  </defs>
+  <rect width="1200" height="700" rx="34" fill="url(#bg)"/>
+  <circle cx="976" cy="103" r="57" fill="#fff" opacity=".6"/>
+  <path d="M144 525 600 355l456 170v81H144Z" fill="url(#field)" stroke="#689b61" stroke-width="5" stroke-linejoin="round"/>
+  <path d="m221 550 379-141 379 141m-660 30 281-105 281 105m-476 30 195-73 195 73" fill="none" stroke="#f7fbef" stroke-width="10" stroke-linecap="round"/>
+  <g fill="#589853" stroke="#39754b" stroke-width="5" stroke-linecap="round">
+    <path d="M354 493v-56m0 30c-19-18-33-17-42-8 8 18 22 25 42 22m0-15c16-18 30-19 40-11-5 19-18 27-39 25"/>
+    <path d="M509 438v-68m0 39c-21-20-37-19-47-9 9 20 25 27 47 24m0-18c17-20 33-21 44-12-6 21-20 30-44 27"/>
+    <path d="M689 438v-68m0 39c-21-20-37-19-47-9 9 20 25 27 47 24m0-18c17-20 33-21 44-12-6 21-20 30-44 27"/>
+    <path d="M846 493v-56m0 30c-19-18-33-17-42-8 8 18 22 25 42 22m0-15c16-18 30-19 40-11-5 19-18 27-39 25"/>
+  </g>
+  <g fill="none" stroke="#b57638" stroke-width="11" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M280 230h100m-29-29 29 29-29 29M540 230h100m-29-29 29 29-29 29M800 230h100m-29-29 29 29-29 29"/>
+  </g>
+  <g fill="#fffdf7" stroke="#c38a48" stroke-width="8">
+    <circle cx="210" cy="230" r="72"/><circle cx="470" cy="230" r="72"/>
+    <circle cx="730" cy="230" r="72"/><circle cx="990" cy="230" r="72"/>
+  </g>
+  <ellipse cx="210" cy="230" rx="22" ry="38" fill="#e9aa41" transform="rotate(40 210 230)"/>
+  <path d="M467 266v-45m0 14q-47 0-42-34 36-3 42 34m0-9q6-41 44-38 1 39-44 38Z" fill="#80b24f" stroke="#538449" stroke-width="7" stroke-linecap="round"/>
+  <path d="M696 258v-29m34 29v-56m34 56v-41" stroke="#639555" stroke-width="18" stroke-linecap="round"/>
+  <path d="m956 230 23 23 45-49" stroke="#408052" fill="none" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

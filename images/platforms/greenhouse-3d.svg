@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" role="img" aria-labelledby="title desc">
+  <title id="title">Greenhouse 3D breeding</title>
+  <desc id="desc">A stylized glass greenhouse with crop rows and a three-dimensional digital growing environment.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#d9f4e2"/><stop offset="1" stop-color="#eff6ff"/></linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff" stop-opacity=".78"/><stop offset="1" stop-color="#9bd6b2" stop-opacity=".35"/></linearGradient>
+    <linearGradient id="soil" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#a8d39e"/><stop offset="1" stop-color="#53865e"/></linearGradient>
+  </defs>
+  <rect width="1200" height="700" rx="34" fill="url(#sky)"/>
+  <circle cx="1004" cy="133" r="67" fill="#fff" opacity=".72"/>
+  <circle cx="1004" cy="133" r="39" fill="#f4d875"/>
+  <path d="M102 263 600 91l498 172v310H102Z" fill="url(#glass)" stroke="#478a65" stroke-width="12" stroke-linejoin="round"/>
+  <path d="M600 95v478M105 264h990M195 232v341m810-341v341M339 183v390m522-390v390" fill="none" stroke="#66a47c" stroke-width="7" opacity=".7"/>
+  <path d="M104 573h992v39H104Z" fill="#d1e5c8"/>
+  <path d="M176 566 600 416l424 150v38H176Z" fill="url(#soil)"/>
+  <path d="m257 575 343-120 343 120M365 593l235-82 235 82M467 610l133-46 133 46" fill="none" stroke="#d6edb9" stroke-width="9" stroke-linecap="round" opacity=".9"/>
+  <g fill="#26734a" stroke="#1e5c3d" stroke-width="4">
+    <path d="M397 516c-5-50 1-83 16-112m-5 56c-37-28-58-25-72-10 12 31 39 42 72 34m2-26c26-31 50-35 67-22-8 33-31 49-66 47"/>
+    <path d="M579 455c-5-61 3-103 19-137m-5 64c-44-30-69-27-85-9 15 34 47 45 85 36m1-28c28-36 55-39 74-24-9 37-35 53-74 51"/>
+    <path d="M774 516c-5-48 1-80 16-109m-5 54c-34-27-56-24-70-8 13 29 38 40 70 32m2-24c25-29 48-33 64-20-8 31-30 46-63 44"/>
+  </g>
+  <g fill="#f5cf67"><circle cx="393" cy="400" r="10"/><circle cx="593" cy="308" r="10"/><circle cx="770" cy="404" r="10"/></g>
+  <g fill="none" stroke="#286947" stroke-width="9" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M1005 454h82m-82 0v-84m0 84 55 55"/>
+    <path d="m1073 440 14 14-14 14m-82-84 14-14 14 14M1060 489v20h-20"/>
+  </g>
+</svg>

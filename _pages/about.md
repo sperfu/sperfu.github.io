@@ -44,6 +44,27 @@ Earlier updates are available in the [AI4BREAD news archive](http://www.ai4bread
 
 # Selected Publications
 
+<section class="platform-feature" id="ai4bread-platforms" aria-labelledby="platform-heading">
+  <div class="platform-feature__header">
+    <h2 id="platform-heading">AI4Bread Research Platforms</h2>
+    <time datetime="2026-12">December 2026</time>
+  </div>
+  <div class="platform-feature__links">
+    <a href="https://greenhouse.ai4bread.com/">
+      <img src="images/platforms/greenhouse-3d.svg" alt="" width="1200" height="700">
+      <span><strong>Greenhouse <span aria-hidden="true">↗</span></strong>Explore crop breeding in an interactive 3D greenhouse.</span>
+    </a>
+    <a href="https://paraseeds.ai4bread.com/">
+      <img src="images/platforms/paraseeds.svg" alt="" width="1200" height="700">
+      <span><strong>ParaSeeds <span aria-hidden="true">↗</span></strong>Compare breeding strategies in parallel.</span>
+    </a>
+    <a href="https://ipheno.ai4bread.com/">
+      <img src="images/platforms/ipheno-vision-language.svg" alt="" width="1200" height="700">
+      <span><strong>iPheno <span aria-hidden="true">↗</span></strong>Ask a vision-language model about traits in crop images.</span>
+    </a>
+  </div>
+</section>
+
 Selected publications are listed chronologically, from newest to oldest. For a complete and up-to-date list, please visit my [Google Scholar profile](https://scholar.google.com/citations?user=5GT4MB4AAAAJ).
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">Plant Communications, 2026</div><img src='images/publications/ipheno.jpg' alt="iPheno model architecture" width="100%"></div></div>
